@@ -1,0 +1,3 @@
+RAG ='chunks'
+
+API= 'AWS S3'
